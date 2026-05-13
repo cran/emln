@@ -1,8 +1,8 @@
 Package: emln
 Type: Package
 Title: Organize, Handle, and Explore Ecological Multilayer Networks
-Version: 1.1.0
-Date: 2026-04-20
+Version: 1.2.0
+Date: 2026-05-13
 Authors@R: c(
     person("Noa", "Frydman", role = "aut"),
     person("Shai", "Pilosof", role = c("aut", "fnd"), email = "pilos@bgu.ac.il"),
@@ -23,11 +23,11 @@ Suggests: bipartite, httpuv, testthat (>= 3.0.0)
 RoxygenNote: 7.3.2
 Config/testthat/edition: 3
 NeedsCompilation: no
-Packaged: 2026-05-03 12:56:17 UTC; geutgalai
+Packaged: 2026-05-13 09:16:40 UTC; geutgalai
 Author: Noa Frydman [aut],
   Shai Pilosof [aut, fnd],
   Shirly Freilikhman [aut],
   Geut Galai [cre]
 Maintainer: Geut Galai <geutg@post.bgu.ac.il>
 Repository: CRAN
-Date/Publication: 2026-05-05 19:20:12 UTC
+Date/Publication: 2026-05-13 11:00:02 UTC
